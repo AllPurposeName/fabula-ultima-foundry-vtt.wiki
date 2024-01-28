@@ -32,8 +32,8 @@ Some elements, like checkbox inputs, will require a listener to properly display
 html.find('.affinity-boxes').on('click', '.affinity-box', async ev => {
    <event manipulation>
    await this.actor.update({
-     [`system.affinities.${thisAffinity}.class`]: affinityKeys[nextAffinityIndex],
-     [`system.affinities.${thisAffinity}.value`]: AFFINITY_MAP[affinityKeys[nextAffinityIndex]],
+     [`system.affinities.${thisAffinity}.class`]: thisAffinityClass,
+     [`system.affinities.${thisAffinity}.value`]: thisAffinityValue,
    });
 })
 ```
