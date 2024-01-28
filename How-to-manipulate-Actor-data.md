@@ -26,7 +26,7 @@ Currently there is an empty [`FabulaUltimaActorSheet`](https://github.com/AllPur
 - [`FabulaUltimaMonsterSheet`](https://github.com/AllPurposeName/fabula-ultima-foundry-vtt/blob/main/src/actor/monster/monster-sheet.js)
 - and eventually other sheets like `party`, `stronghold`, etc...
 
-It's in these child sheet classes where your individual lister overrides can be found.\
+It's in these child sheet classes where your individual listener overrides can be found.\
 Some elements, like checkbox inputs, will require a listener to properly display its actual checked status, then `async/await` an `update` to ensure the data is available for the automatic re-render:
 ```
 html.find('.affinity-boxes').on('click', '.affinity-box', async ev => {
