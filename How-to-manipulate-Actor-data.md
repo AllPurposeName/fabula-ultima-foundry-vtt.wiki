@@ -43,8 +43,7 @@ The `Actor` class is pretty blackboxy, but we do have the important [`FabulaUlti
 - image defaults
 - `Actor` constructor access
 
-When I didn't quite understand how `template.json` worked yet, the only way I was able to provide default data at the actor level was via constructor in this file.\
-([PR](https://github.com/AllPurposeName/fabula-ultima-foundry-vtt/pull/60/files#diff-4e09096e9d3c5456adf04738a2bd3419aca78bc8c28e1a85fa38caf05362caa4) for reference)\
+When I didn't quite understand how `template.json` worked yet, the only way I was able to provide default data at the actor level was via constructor in this file. ([PR](https://github.com/AllPurposeName/fabula-ultima-foundry-vtt/pull/60/files#diff-4e09096e9d3c5456adf04738a2bd3419aca78bc8c28e1a85fa38caf05362caa4) for reference)\
 While this is a viable solution, we want to maintain `template.json` as our source of truth for our defaults.
 
 # Other notes
