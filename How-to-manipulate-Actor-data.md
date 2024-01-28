@@ -30,6 +30,7 @@ It's in these child sheet classes where your individual listener overrides can b
 Some elements, like checkbox inputs, will require a listener to properly display its actual checked status, then `async/await` an `update` to ensure the data is available for the automatic re-render:
 ```
 html.find('.affinity-boxes').on('click', '.affinity-box', async ev => {
+   <event manipulation>
    await this.actor.update({
      [`system.affinities.${thisAffinity}.class`]: affinityKeys[nextAffinityIndex],
      [`system.affinities.${thisAffinity}.value`]: AFFINITY_MAP[affinityKeys[nextAffinityIndex]],
